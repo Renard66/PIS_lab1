@@ -1,0 +1,19 @@
+# База данных SQLite
+*.sqlite3
+db.sqlite3
+
+# Виртуальное окружение Python
+venv/
+env/
+
+# Служебные файлы PyCharm
+.idea/
+*.iml
+
+# Файлы кэша Python
+pycache/
+*.pyc
+
+# Файлы операционной системы
+Thumbs.db
+.DS_Store
